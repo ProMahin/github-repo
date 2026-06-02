@@ -8,3 +8,9 @@
 .p-tag{
     text-align: justify;
 }
+*{
+    margin: 0;
+}
+div{
+    margin: 10px;
+}
